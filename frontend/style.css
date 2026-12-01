@@ -1,0 +1,124 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+header {
+  background: #166534;
+  color: white;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 16px;
+  display: grid;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input, select {
+  border: 1px solid #cbd5e1;
+}
+
+button {
+  margin-top: 12px;
+  background: #15803d;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #166534;
+}
+
+.tabela-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #dcfce7;
+}
+
+#mensagem {
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #475569;
+}
+
+/* Histórico veterinário */
+
+.item-historico {
+  background-color: #f4f8f5;
+  border-left: 4px solid #16803c;
+  border-radius: 6px;
+  padding: 14px;
+  margin-top: 12px;
+}
+
+.item-historico h3 {
+  margin: 0 0 8px;
+  color: #176534;
+}
+
+.item-historico p {
+  margin: 5px 0;
+  line-height: 1.5;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  resize: vertical;
+}

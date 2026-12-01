@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VetControl - Gestão Veterinária</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>VetControl</h1>
+    <p>Sistema de Gestão Veterinária</p>
+  </header>
+
+  <main>
+
+    <!-- CADASTRO DE ANIMAIS -->
+    <section class="card">
+      <h2>Cadastro de Animais</h2>
+
+      <form id="formAnimal">
+        <label for="nome">Nome do animal</label>
+        <input type="text" id="nome" required>
+
+        <label for="especie">Espécie</label>
+        <select id="especie" required>
+          <option value="">Selecione</option>
+          <option value="Cachorro">Cachorro</option>
+          <option value="Gato">Gato</option>
+          <option value="Ave">Ave</option>
+          <option value="Outro">Outro</option>
+        </select>
+
+        <label for="raca">Raça</label>
+        <input type="text" id="raca">
+
+        <label for="idade">Idade (anos)</label>
+        <input type="number" id="idade" min="0" step="1">
+
+        <label for="tutor">Nome do tutor</label>
+        <input type="text" id="tutor" required>
+
+        <button type="submit">Cadastrar Animal</button>
+      </form>
+
+      <p id="mensagem" role="status"></p>
+    </section>
+
+    <!-- ANIMAIS CADASTRADOS -->
+    <section class="card">
+      <h2>Animais Cadastrados</h2>
+
+      <div class="tabela-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Espécie</th>
+              <th>Raça</th>
+              <th>Idade</th>
+              <th>Tutor</th>
+            </tr>
+          </thead>
+          <tbody id="listaAnimais"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- REGISTRO DE ATENDIMENTOS -->
+    <section class="card">
+      <h2>Registro de Atendimentos</h2>
+
+      <form id="formAtendimento">
+        <label for="animalAtendimento">Animal</label>
+        <select id="animalAtendimento" required>
+          <option value="">Selecione um animal</option>
+        </select>
+
+        <label for="tipoAtendimento">Tipo de atendimento</label>
+        <select id="tipoAtendimento" required>
+          <option value="">Selecione</option>
+          <option value="Consulta">Consulta</option>
+          <option value="Exame">Exame</option>
+          <option value="Procedimento">Procedimento</option>
+          <option value="Vacinação">Vacinação</option>
+        </select>
+
+        <label for="dataAtendimento">Data</label>
+        <input type="date" id="dataAtendimento" required>
+
+        <label for="descricaoAtendimento">Descrição</label>
+        <textarea
+          id="descricaoAtendimento"
+          rows="4"
+          placeholder="Descreva o atendimento"
+        ></textarea>
+
+        <button type="submit">Registrar Atendimento</button>
+      </form>
+
+      <p id="mensagemAtendimento" role="status"></p>
+    </section>
+
+    <!-- HISTÓRICO VETERINÁRIO -->
+    <section class="card">
+      <h2>Histórico Veterinário</h2>
+
+      <label for="animalHistorico">Selecione o animal</label>
+      <select id="animalHistorico">
+        <option value="">Selecione um animal</option>
+      </select>
+
+      <div id="listaHistorico"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>VetControl - Projeto Integrador ADS 3</p>
+    <p>UNIMAR - Universidade de Marília</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

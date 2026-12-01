@@ -1,0 +1,22 @@
+
+{
+  "name": "vetcontrol-backend",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de clinica veterinaria VetControl",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "veterinaria",
+    "nodejs",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
