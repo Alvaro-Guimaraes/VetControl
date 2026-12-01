@@ -1,6 +1,6 @@
 VETCONTROL - SISTEMA WEB DE GESTAO VETERINARIA
-UNIMAR - Projeto Integrador Extensionista ADS 3
-Conclusao: 23 de novembro de 2026 | Marilia - SP
+
+
 
 DESCRICAO
 Sistema web para cadastrar animais, registrar atendimentos e consultar historico veterinario.
