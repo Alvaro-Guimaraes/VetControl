@@ -255,3 +255,33 @@ td {
     min-width: 420px;
   }
 }
+
+/* Alinhamento dos cartões superiores */
+
+@media (min-width: 901px) {
+
+  main > .card:nth-child(1),
+  main > .card:nth-child(3) {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+  }
+
+  main > .card:nth-child(1) form,
+  main > .card:nth-child(3) form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  main > .card:nth-child(1) form button,
+  main > .card:nth-child(3) form button {
+    margin-top: auto;
+  }
+
+  textarea {
+    flex: 1;
+    min-height: 100px;
+  }
+}
+
